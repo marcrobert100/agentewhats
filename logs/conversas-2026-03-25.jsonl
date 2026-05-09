@@ -1,0 +1,18 @@
+{"ts":"2026-03-25T20:44:49.438Z","tipo":"entrada","de":"167800614207630@lid","mensagem":"Boa tarde"}
+{"ts":"2026-03-25T20:44:52.101Z","tipo":"saida","para":"167800614207630@lid","mensagem":"👋 Olá! Bem-vindo ao *Delivery Express*!\n\nAntes de começar, qual é o seu *nome*? 😊"}
+{"ts":"2026-03-25T20:45:00.195Z","tipo":"entrada","de":"167800614207630@lid","mensagem":"Marcos"}
+{"ts":"2026-03-25T20:45:05.016Z","tipo":"saida","para":"167800614207630@lid","mensagem":"Olá, *Marcos*! 😊\n\nQue bom ter você aqui! Escolha uma opção:\n\n*1* 🍽️ Ver Cardápio\n*2* 🛒 Fazer Pedido\n*3* 📦 Meu Pedido\n*4* 🕐 Horário\n*5* 💳 Pagamento\n*6* 👤 Atendente\n*7* 🔥 Promoções\n\n_Ou é só digitar o que quer!_ 😊"}
+{"ts":"2026-03-25T20:45:09.929Z","tipo":"entrada","de":"167800614207630@lid","mensagem":"7"}
+{"ts":"2026-03-25T20:45:14.712Z","tipo":"saida","para":"167800614207630@lid","mensagem":"\n📋 *Resumo das promoções:*\n*P1* — saduiche duplo (R$ 30,00)\n\nDigite o código (ex: *P1*) para pedir! 🛒\n\n*0* ↩️ Voltar ao menu"}
+{"ts":"2026-03-25T20:45:21.718Z","tipo":"entrada","de":"167800614207630@lid","mensagem":"0"}
+{"ts":"2026-03-25T20:45:26.717Z","tipo":"saida","para":"167800614207630@lid","mensagem":"Olá! 👋 Bem-vindo ao *Delivery Express*!\n\nEscolha uma opção:\n\n*1* 🍽️ Ver Cardápio\n*2* 🛒 Fazer Pedido\n*3* 📦 Meu Pedido\n*4* 🕐 Horário\n*5* 💳 Pagamento\n*6* 👤 Atendente\n*7* 🔥 Promoções Especiais\n\n_Ou é só digitar o que quer!_ 😊"}
+{"ts":"2026-03-25T21:11:29.646Z","tipo":"entrada","de":"167800614207630@lid","mensagem":"Oi"}
+{"ts":"2026-03-25T21:11:32.310Z","tipo":"saida","para":"167800614207630@lid","mensagem":"👋 Olá! Bem-vindo ao *Delivery Express*!\n\nAntes de começar, qual é o seu *nome*? 😊"}
+{"ts":"2026-03-25T21:11:40.911Z","tipo":"entrada","de":"167800614207630@lid","mensagem":"Mony"}
+{"ts":"2026-03-25T21:11:45.648Z","tipo":"saida","para":"167800614207630@lid","mensagem":"Olá, *Mony*! 😊\n\nQue bom ter você aqui! Escolha uma opção:\n\n*1* 🍽️ Ver Cardápio\n*2* 🛒 Fazer Pedido\n*3* 📦 Meu Pedido\n*4* 🕐 Horário\n*5* 💳 Pagamento\n*6* 👤 Atendente\n*7* 🔥 Promoções\n\n_Ou é só digitar o que quer!_ 😊"}
+{"ts":"2026-03-25T21:12:02.025Z","tipo":"entrada","de":"167800614207630@lid","mensagem":"6"}
+{"ts":"2026-03-25T21:12:06.613Z","tipo":"saida","para":"167800614207630@lid","mensagem":"👤 *Atendente chamado!* ✅\n\nUm de nossos atendentes foi notificado e vai te responder aqui em breve. 😊\n_O bot está pausado. Quando resolver, o atendente encerra e o bot volta._"}
+{"ts":"2026-03-25T21:14:10.879Z","tipo":"entrada","de":"167800614207630@lid","mensagem":"Oi"}
+{"ts":"2026-03-25T21:14:15.888Z","tipo":"saida","para":"167800614207630@lid","mensagem":"Olá, *Mony*! 👋 Bem-vindo ao *Delivery Express*!\n\nEscolha uma opção:\n\n*1* 🍽️ Ver Cardápio\n*2* 🛒 Fazer Pedido\n*3* 📦 Meu Pedido\n*4* 🕐 Horário\n*5* 💳 Pagamento\n*6* 👤 Atendente\n*7* 🔥 Promoções Especiais\n\n_Ou é só digitar o que quer!_ 😊"}
+{"ts":"2026-03-25T21:14:19.155Z","tipo":"entrada","de":"167800614207630@lid","mensagem":"1"}
+{"ts":"2026-03-25T21:14:24.151Z","tipo":"saida","para":"167800614207630@lid","mensagem":"📋 *CARDÁPIO Delivery Express*\n\n🍕 Pizzas\n  • *Pizza Margherita* — R$ 25,00 / 35,00 / 42,00 (P/M/G)\n  • *Pizza Calabresa* — R$ 28,00 / 38,00 / 45,00 (P/M/G)\n  • *Pizza Frango c/ Catupiry* — R$ 30,00 / 42,00 / 50,00 (P/M/G)\n\n🍔 Lanches\n  • *X-Burguer Clássico* — R$ 22,00\n  • *X-Bacon Duplo* — R$ 32,00\n  • *Veggie Burguer* — R$ 28,00\n\n🥤 Bebidas\n  • *Refrigerante Lata* — R$ 6,00\n  • *Suco Natural 500ml* — R$ 10,00\n  • *Água Mineral* — R$ 4,00\n\n💰 *Pedido mínimo:* R$ 20\n🛵 *Taxa de entrega:* R$ 5,00\n⏱️ *Tempo médio:* 30 a 50 minutos\n\nPara pedir, é só me dizer o que deseja! 😄\n\n*0* ↩️ Voltar ao menu"}

@@ -1,0 +1,6 @@
+2026/05/04-09:14:32.640 fac Reusing MANIFEST C:\xampp\htdocs\agente\.opencode\casa\.wwebjs_auth\session-delivery-bot\Default\Local Storage\leveldb/MANIFEST-000001
+2026/05/04-09:14:32.647 fac Recovering log #22
+2026/05/04-09:14:32.650 fac Reusing old log C:\xampp\htdocs\agente\.opencode\casa\.wwebjs_auth\session-delivery-bot\Default\Local Storage\leveldb/000022.log 
+2026/05/04-09:16:33.060 fac Level-0 table #25: started
+2026/05/04-09:16:33.093 fac Level-0 table #25: 16596 bytes OK
+2026/05/04-09:16:33.098 fac Delete type=0 #22

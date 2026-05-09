@@ -1,0 +1,75 @@
+{
+  "14366715961472@lid": {
+    "numero": "14366715961472@lid",
+    "nome": "oi",
+    "pedidos": [
+      {
+        "numPedido": "27041",
+        "inicio": "2026-05-04T12:30:27.041Z",
+        "confirmado": "2026-05-04T12:33:15.156Z",
+        "itens": "2x suco de uva          R$   30,00\n--------------------------------\nSUBTOTAL:            R$   30,00\nTAXA ENTREGA:        R$    5,00\n--------------------------------\nTOTAL:               R$   35,00\n--------------------------------",
+        "producao": "--------------------------------\n      CUPOM DE PRODUÇÃO         \n--------------------------------\nPEDIDO: #27041\nHORA:   09:33\nCLIENTE: 14366715961472\n--------------------------------\n2x suco de uva\n--------------------------------\nOBSERVAÇÕES:\nSem cebola\n--------------------------------",
+        "pagamento": "================================\n      CUPOM DE PAGAMENTO       \n================================\nPEDIDO: #27041\nDATA:  04/05/2026\nHORA:  09:33\nCLIENTE: (82) 99185-6656\n--------------------------------\n2x suco de uva          R$   30,00\n--------------------------------\nSUBTOTAL:         R$   30,00\nTAXA ENTREGA:     R$    5,00\n--------------------------------\nTOTAL:          R$   35,00\n================================\nPAGAMENTO: Pix\n--------------------------------\nENDEREÇO:\no João Paulo Silva, Nº o número 3 — Centro (Ref: Boeira)\nRef: Boeira\n================================",
+        "itensOriginal": "2x suco de uva — 15",
+        "subtotal": 30,
+        "taxaEntrega": 5,
+        "total": 35,
+        "pagamentoTipo": "Pix",
+        "troco": "",
+        "observacao": "Sem cebola",
+        "endereco": "o João Paulo Silva, Nº o número 3 — Centro (Ref: Boeira)",
+        "complemento": "",
+        "referencia": "Boeira",
+        "telefone": "(82) 99185-6656",
+        "mapsUrl": null,
+        "data": "2026-05-04T12:33:15.159Z"
+      }
+    ],
+    "totalGasto": 0,
+    "ultimoPedido": {
+      "numPedido": "27041",
+      "inicio": "2026-05-04T12:30:27.041Z",
+      "confirmado": "2026-05-04T12:33:15.156Z",
+      "itens": "2x suco de uva          R$   30,00\n--------------------------------\nSUBTOTAL:            R$   30,00\nTAXA ENTREGA:        R$    5,00\n--------------------------------\nTOTAL:               R$   35,00\n--------------------------------",
+      "producao": "--------------------------------\n      CUPOM DE PRODUÇÃO         \n--------------------------------\nPEDIDO: #27041\nHORA:   09:33\nCLIENTE: 14366715961472\n--------------------------------\n2x suco de uva\n--------------------------------\nOBSERVAÇÕES:\nSem cebola\n--------------------------------",
+      "pagamento": "================================\n      CUPOM DE PAGAMENTO       \n================================\nPEDIDO: #27041\nDATA:  04/05/2026\nHORA:  09:33\nCLIENTE: (82) 99185-6656\n--------------------------------\n2x suco de uva          R$   30,00\n--------------------------------\nSUBTOTAL:         R$   30,00\nTAXA ENTREGA:     R$    5,00\n--------------------------------\nTOTAL:          R$   35,00\n================================\nPAGAMENTO: Pix\n--------------------------------\nENDEREÇO:\no João Paulo Silva, Nº o número 3 — Centro (Ref: Boeira)\nRef: Boeira\n================================",
+      "itensOriginal": "2x suco de uva — 15",
+      "subtotal": 30,
+      "taxaEntrega": 5,
+      "total": 35,
+      "pagamentoTipo": "Pix",
+      "troco": "",
+      "observacao": "Sem cebola",
+      "endereco": "o João Paulo Silva, Nº o número 3 — Centro (Ref: Boeira)",
+      "complemento": "",
+      "referencia": "Boeira",
+      "telefone": "(82) 99185-6656",
+      "mapsUrl": null,
+      "data": "2026-05-04T12:33:15.159Z"
+    },
+    "totalPedidos": 1,
+    "ultimaPesquisa": [
+      {
+        "pergunta": "Qualidade da comida",
+        "emoji": "⭐",
+        "nota": 5
+      },
+      {
+        "pergunta": "Tempo de entrega",
+        "emoji": "🚀",
+        "nota": 2
+      },
+      {
+        "pergunta": "Atendimento",
+        "emoji": "💬",
+        "nota": 5
+      },
+      {
+        "pergunta": "Embalagem",
+        "emoji": "📦",
+        "nota": 5
+      }
+    ],
+    "ultimaAvaliacaoMedia": 4.3
+  }
+}

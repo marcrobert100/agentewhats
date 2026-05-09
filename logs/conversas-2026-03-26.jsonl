@@ -1,0 +1,34 @@
+{"ts":"2026-03-26T02:43:08.500Z","tipo":"entrada","de":"167800614207630@lid","mensagem":"Oi"}
+{"ts":"2026-03-26T02:43:11.087Z","tipo":"saida","para":"167800614207630@lid","mensagem":"👋 Olá! Bem-vindo ao *Delivery Express*!\n\nAntes de começar, qual é o seu *nome*? 😊"}
+{"ts":"2026-03-26T02:43:18.515Z","tipo":"entrada","de":"167800614207630@lid","mensagem":"Simone"}
+{"ts":"2026-03-26T02:43:23.401Z","tipo":"saida","para":"167800614207630@lid","mensagem":"Olá, *Simone*! 😊\n\nQue bom ter você aqui! Escolha uma opção:\n\n*1* 🍽️ Ver Cardápio\n*2* 🛒 Fazer Pedido\n*3* 📦 Meu Pedido\n*4* 🕐 Horário\n*5* 💳 Pagamento\n*6* 👤 Atendente\n*7* 🔥 Promoções\n\n_Ou é só digitar o que quer!_ 😊"}
+{"ts":"2026-03-26T02:43:33.062Z","tipo":"entrada","de":"167800614207630@lid","mensagem":"7"}
+{"ts":"2026-03-26T02:43:37.493Z","tipo":"saida","para":"167800614207630@lid","mensagem":"\n📋 *Resumo das promoções:*\n*P1* — saduiche duplo (R$ 30,00)\n\nDigite o código (ex: *P1*) para pedir! 🛒\n\n*0* ↩️ Voltar ao menu"}
+{"ts":"2026-03-26T02:43:51.607Z","tipo":"entrada","de":"167800614207630@lid","mensagem":"P1"}
+{"ts":"2026-03-26T02:43:55.965Z","tipo":"saida","para":"167800614207630@lid","mensagem":"✅ *saduiche duplo* adicionado ao pedido! 🎉\n💰 Subtotal: R$ 30,00 + taxa = *R$ 35,00*\n\n▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰\n👇 *Deseja mais alguma coisa?*\n\n*1* ➕ Mais itens\n*2* ✅ Continuar para entrega\n*4* 🔄 Recomeçar"}
+{"ts":"2026-03-26T02:44:04.551Z","tipo":"entrada","de":"167800614207630@lid","mensagem":"2"}
+{"ts":"2026-03-26T02:44:09.329Z","tipo":"saida","para":"167800614207630@lid","mensagem":"✅ *Pedido:* _saduiche duplo — R$ 30,00_\n\n━━━━━━━━━━━━━━━━━━━━━━\n📍 *Endereço de entrega*\n━━━━━━━━━━━━━━━━━━━━━━\n\nEnvie de duas formas:\n\n📌 *GPS — mais rápido!*\nToque em 📎 → Localização → Enviar localização\n\n✏️ *Ou digitar:*\nQual a *rua ou avenida?*"}
+{"ts":"2026-03-26T02:44:19.354Z","tipo":"entrada","de":"167800614207630@lid","mensagem":"Rua João Paulo ll"}
+{"ts":"2026-03-26T02:44:22.034Z","tipo":"saida","para":"167800614207630@lid","mensagem":"📍✅ *Rua João Paulo ll*\n\n🏘️ *Qual o bairro?*\n_Ex: Centro, Farol, Ponta Verde..._"}
+{"ts":"2026-03-26T02:44:26.955Z","tipo":"entrada","de":"167800614207630@lid","mensagem":"Centro"}
+{"ts":"2026-03-26T02:44:29.298Z","tipo":"saida","para":"167800614207630@lid","mensagem":"✅ *Centro*\n\n🔢 *Número do imóvel?*\n_Sem número? Responda_ *sem número*"}
+{"ts":"2026-03-26T02:44:32.766Z","tipo":"entrada","de":"167800614207630@lid","mensagem":"3"}
+{"ts":"2026-03-26T02:44:35.905Z","tipo":"saida","para":"167800614207630@lid","mensagem":"✅ Nº *3*\n\n📌 *Ponto de referência:*\n_Ex: \"próximo ao Mercadão\", \"em frente à escola\"_\n\n_Sem referência? Responda_ *não*"}
+{"ts":"2026-03-26T02:44:39.465Z","tipo":"entrada","de":"167800614207630@lid","mensagem":"N"}
+{"ts":"2026-03-26T02:44:42.489Z","tipo":"saida","para":"167800614207630@lid","mensagem":"✅ Sem referência.\n\n🏠 *Tipo de imóvel:*\n\n*1* — Casa\n*2* — Apartamento / Edifício\n*3* — Comércio / Escritório"}
+{"ts":"2026-03-26T02:44:45.702Z","tipo":"entrada","de":"167800614207630@lid","mensagem":"1"}
+{"ts":"2026-03-26T02:44:47.893Z","tipo":"saida","para":"167800614207630@lid","mensagem":"🏠 *Casa* ✅\n\n📞 *Seu telefone para contato:*\n_Ex: 82 99999-9999_"}
+{"ts":"2026-03-26T02:44:57.461Z","tipo":"entrada","de":"167800614207630@lid","mensagem":"82991856656"}
+{"ts":"2026-03-26T02:45:00.768Z","tipo":"saida","para":"167800614207630@lid","mensagem":"✅ *82991856656*\n\n━━━━━━━━━━━━━━━━━━━━━━\n💳 *Forma de pagamento:*\n━━━━━━━━━━━━━━━━━━━━━━\n\n  *1* — Dinheiro\n  *2* — Cartão\n  *3* — Pix\n\n_Digite o número da opção_"}
+{"ts":"2026-03-26T02:45:04.244Z","tipo":"entrada","de":"167800614207630@lid","mensagem":"1"}
+{"ts":"2026-03-26T02:45:07.175Z","tipo":"saida","para":"167800614207630@lid","mensagem":"💵 *Dinheiro* ✅\n\n💰 *Vai precisar de troco?*\nInforme o valor: _Ex: 50, 100_\n\nSem troco? Responda *não*"}
+{"ts":"2026-03-26T02:45:11.065Z","tipo":"entrada","de":"167800614207630@lid","mensagem":"N"}
+{"ts":"2026-03-26T02:45:13.991Z","tipo":"saida","para":"167800614207630@lid","mensagem":"✅ Sem troco.\n\n━━━━━━━━━━━━━━━━━━━━━━\n📝 *Alguma observação?*\n━━━━━━━━━━━━━━━━━━━━━━\n\n_Ex: sem cebola, bem passado..._\n\nSem observação? Responda *não*"}
+{"ts":"2026-03-26T02:45:17.940Z","tipo":"entrada","de":"167800614207630@lid","mensagem":"N"}
+{"ts":"2026-03-26T02:45:22.987Z","tipo":"saida","para":"167800614207630@lid","mensagem":"\n🧾✨ *RESUMO DO PEDIDO Nº 32041* ✨🧾\n▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰\n\n🛒 *Seus itens:*\n_saduiche duplo — R$ 30,00_\n\n💰 *Subtotal:* R$ 30,00\n🛵 *Taxa:* R$ 5,00\n━━━━━━━━━━━━━━━━━━━━━━\n💵 *TOTAL: R$ 35,00*\n\n📍 *Rua João Paulo ll, Nº 3 — Centro*\n📞 *Telefone:* 82991856656\n💳 *Pagamento:* Dinheiro\n⏱️ *Previsão:* 30 a 50 minutos\n\n▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰\n👇 *Confira e responda:*\n\n*1* ✅ Confirmar e enviar\n*2* ✏️  Corrigir informações\n*3* ➕ Adicionar mais itens\n*4* 🗑️ Remover um item\n*5* 🔄 Recomeçar do zero"}
+{"ts":"2026-03-26T02:45:29.698Z","tipo":"entrada","de":"167800614207630@lid","mensagem":",1"}
+{"ts":"2026-03-26T02:45:34.762Z","tipo":"saida","para":"167800614207630@lid","mensagem":"\n🧾✨ *RESUMO DO PEDIDO Nº 32041* ✨🧾\n▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰\n\n🛒 *Seus itens:*\n_saduiche duplo — R$ 30,00_\n\n💰 *Subtotal:* R$ 30,00\n🛵 *Taxa:* R$ 5,00\n━━━━━━━━━━━━━━━━━━━━━━\n💵 *TOTAL: R$ 35,00*\n\n📍 *Rua João Paulo ll, Nº 3 — Centro*\n📞 *Telefone:* 82991856656\n💳 *Pagamento:* Dinheiro\n⏱️ *Previsão:* 30 a 50 minutos\n\n▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰\n👇 *Confira e responda:*\n\n*1* ✅ Confirmar e enviar\n*2* ✏️  Corrigir informações\n*3* ➕ Adicionar mais itens\n*4* 🗑️ Remover um item\n*5* 🔄 Recomeçar do zero"}
+{"ts":"2026-03-26T02:45:41.608Z","tipo":"entrada","de":"167800614207630@lid","mensagem":"1"}
+{"ts":"2026-03-26T02:45:46.708Z","tipo":"saida","para":"167800614207630@lid","mensagem":"\n🎉🎊 *PEDIDO Nº 32041 CONFIRMADO!* 🎊🎉\n\n▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰\n✅ *Recebemos seu pedido!*\n👨‍🍳 *Já estamos preparando!*\n▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰\n\n🛒 *Itens do pedido:*\n   saduiche duplo — R$ 30,00\n\n🛵 *Taxa de entrega:* R$ 5,00\n━━━━━━━━━━━━━━━━━━━━━\n💵 *TOTAL: R$ 35,00*\n⏱️ *Previsão de entrega:* 30 a 50 minutos\n\n🛵 _A caminho em breve!_\n❓ _Qualquer dúvida é só chamar!_ 😊"}
+{"ts":"2026-03-26T23:03:15.646Z","tipo":"entrada","de":"167800614207630@lid","mensagem":"Boa noite"}
+{"ts":"2026-03-26T23:03:18.115Z","tipo":"saida","para":"167800614207630@lid","mensagem":"👋 Olá! Bem-vindo ao *Delivery Express*!\n\nAntes de começar, qual é o seu *nome*? 😊"}
